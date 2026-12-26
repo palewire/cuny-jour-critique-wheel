@@ -34,7 +34,7 @@ USAGE EXAMPLE:
 -->
 <script>
   import { getContext, onDestroy } from 'svelte';
-  import maplibregl from 'maplibre-gl';
+  import { Popup } from 'maplibre-gl';
 
   let {
     id, // Unique layer identifier (required)
@@ -73,7 +73,7 @@ USAGE EXAMPLE:
     if (!html) return;
 
     if (openPopup) openPopup.remove();
-    openPopup = new maplibregl.Popup({ closeButton: true, closeOnClick: true })
+    openPopup = new Popup({ closeButton: true, closeOnClick: true })
       .setLngLat(e.lngLat)
       .setHTML(html)
       .addTo(ctx.getMap());

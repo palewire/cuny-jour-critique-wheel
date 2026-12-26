@@ -6,7 +6,7 @@ to pick who gives feedback and what kind of feedback they give.
 
 ## Tech stack
 
-- SvelteKit 2 + Svelte 5
+- SvelteKit 3 + Svelte 5
 - Vite
 - Vitest + Testing Library
 - Storybook

@@ -22,6 +22,7 @@ USAGE EXAMPLE:
 </Map>
 -->
 <script>
+  import { loadMapLibre } from './loadMapLibre.js';
   import { onMount, setContext } from 'svelte';
   import 'maplibre-gl/dist/maplibre-gl.css';
 
@@ -84,7 +85,7 @@ USAGE EXAMPLE:
   onMount(() => {
     let mounted = true;
 
-    import('maplibre-gl')
+    loadMapLibre()
       .then(({ Map: MaplibreMap }) => {
         if (!mounted) return;
 

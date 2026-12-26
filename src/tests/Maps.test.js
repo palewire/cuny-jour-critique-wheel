@@ -57,6 +57,7 @@ vi.mock('maplibre-gl', () => {
 
   return {
     Map: MockMap,
+    setWorkerUrl: vi.fn(),
     default: { Map: MockMap },
   };
 });
