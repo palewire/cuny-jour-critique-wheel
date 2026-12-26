@@ -166,6 +166,7 @@
     }
   }
 
+  // eslint-disable-next-line no-unused-vars
   function handleReset() {
     phase = 'setup';
     presentationOrder = [];
