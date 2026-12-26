@@ -1,6 +1,7 @@
 <script>
   let {
     value = $bindable(''),
+    // eslint-disable-next-line no-unused-vars
     studentCount = 0,
     error = '',
     onsubmit = () => {},
