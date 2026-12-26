@@ -17,6 +17,7 @@ USAGE EXAMPLE:
 />
 -->
 <script>
+  import { loadMapLibre } from './loadMapLibre.js';
   import { onMount } from 'svelte';
   import 'maplibre-gl/dist/maplibre-gl.css';
 
@@ -87,7 +88,7 @@ USAGE EXAMPLE:
   onMount(() => {
     let mounted = true;
 
-    import('maplibre-gl')
+    loadMapLibre()
       .then(({ Map }) => {
         if (!mounted) return;
         const currentStyleUrl = styleUrl;
